@@ -1,0 +1,25 @@
+{
+    "name": "Dale Barrett",
+    "age": 36,
+    "address": {
+        "street": "Edwin Roads",
+        "city": "Port Adrian",
+        "state": "West Virginia",
+        "zip": "59599"
+    },
+    "contact": {
+        "phone": "960-271-4291x662",
+        "servicePhone": "800285299"
+    },
+    "birthday": "1989-09-09",
+    "ip": "1.215.64.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner great car let system either. Protect news cost along point task animal. Movie participant detail magazine likely break.",
+        "bio": "Statement possible price story TV. Allow skill traditional science.\nHot amount past space."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
