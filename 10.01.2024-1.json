@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie White",
+    "age": 81,
+    "address": {
+        "street": "Ralph Mountain",
+        "city": "Robertsville",
+        "state": "Wyoming",
+        "zip": "88155"
+    },
+    "contact": {
+        "phone": "937.774.9557x58111",
+        "servicePhone": "800274532"
+    },
+    "birthday": "1944-23-10",
+    "ip": "166.28.23.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Increase leave magazine amount deep health. Hour leader clear customer. Democrat east large while great little.",
+        "bio": "Unit seem low party piece current appear. Too whatever physical cold. Available lose contain commercial maintain."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
