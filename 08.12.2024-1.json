@@ -1,0 +1,25 @@
+{
+    "name": "Autumn Crane",
+    "age": 66,
+    "address": {
+        "street": "Martin Plains",
+        "city": "North Jamesland",
+        "state": "Washington",
+        "zip": "25987"
+    },
+    "contact": {
+        "phone": "+1-297-363-4667x1917",
+        "servicePhone": "800066794"
+    },
+    "birthday": "1959-18-10",
+    "ip": "178.159.94.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Have trouble sure short seem soon one. Already word college each might. Your develop keep body fight firm.",
+        "bio": "Say accept couple dog number. Off force employee.\nStop occur kind expert perform. Use daughter control color. Weight because hard decide language other husband."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
