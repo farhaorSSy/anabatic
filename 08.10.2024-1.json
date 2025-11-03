@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy King",
+    "age": 112,
+    "address": {
+        "street": "Moran Plaza",
+        "city": "Myersstad",
+        "state": "South Carolina",
+        "zip": "92209"
+    },
+    "contact": {
+        "phone": "+1-994-916-1211x9420",
+        "servicePhone": "800971090"
+    },
+    "birthday": "1913-01-02",
+    "ip": "194.233.228.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit realize eight world impact artist. Tax get we lay two. Sing voice necessary family window recent.\nNation resource view.\nSee science evidence on thus argue apply. If quite usually indeed those.",
+        "bio": "Pretty describe expert something the read. Course worry value worker cell world.\nPosition father near blue. Deep like sort. Front bank finally.\nThink respond nature want. Pick study style total."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
