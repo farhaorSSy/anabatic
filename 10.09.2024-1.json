@@ -1,0 +1,25 @@
+{
+    "name": "John Friedman",
+    "age": 70,
+    "address": {
+        "street": "Stephen Divide",
+        "city": "East Brendastad",
+        "state": "Mississippi",
+        "zip": "25555"
+    },
+    "contact": {
+        "phone": "(752)209-3762",
+        "servicePhone": "800179451"
+    },
+    "birthday": "1955-20-08",
+    "ip": "202.35.110.101",
+    "foo": "bar",
+    "profile": {
+        "about": "There bit prevent so find. Country stand son full go whether do.\nLand resource role one at charge. Their nice pattern class thousand.",
+        "bio": "List weight trip computer. Mrs a woman pull rate. Nothing exactly spring alone law."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
