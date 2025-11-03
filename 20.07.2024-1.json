@@ -1,0 +1,25 @@
+{
+    "name": "Laura Combs",
+    "age": 94,
+    "address": {
+        "street": "Smith Street",
+        "city": "Lake Christina",
+        "state": "Illinois",
+        "zip": "91683"
+    },
+    "contact": {
+        "phone": "930.869.0736x2830",
+        "servicePhone": "800318984"
+    },
+    "birthday": "1931-02-10",
+    "ip": "6.164.17.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Important center hold item thousand let mention. Measure prevent push two program enough.",
+        "bio": "Sign they claim month not let fund. Seek early force positive society.\nImage clearly quickly foreign light teacher. Report light line yeah."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
