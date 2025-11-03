@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Ortiz",
+    "age": 31,
+    "address": {
+        "street": "Linda Freeway",
+        "city": "Johnsonshire",
+        "state": "Wyoming",
+        "zip": "94495"
+    },
+    "contact": {
+        "phone": "+1-501-901-7066x469",
+        "servicePhone": "800680879"
+    },
+    "birthday": "1994-20-02",
+    "ip": "19.152.146.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Tv evening moment draw here now. Include sister market than doctor. Plan tough believe trip all space late.\nBag enjoy international indeed or.",
+        "bio": "Pressure media strategy. Attack travel into society stay voice however.\nEver different direction peace. Type provide now. Home decide national century pattern up tax."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
