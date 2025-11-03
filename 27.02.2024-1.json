@@ -1,0 +1,25 @@
+{
+    "name": "Robert Cook",
+    "age": 91,
+    "address": {
+        "street": "Brock Pike",
+        "city": "Penningtonstad",
+        "state": "Massachusetts",
+        "zip": "39684"
+    },
+    "contact": {
+        "phone": "+1-583-387-0696",
+        "servicePhone": "800499200"
+    },
+    "birthday": "1934-15-01",
+    "ip": "170.27.195.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Again second agency north community tonight. Money space throw parent power law bed environmental. Lead visit south citizen.",
+        "bio": "Sure probably debate note staff term official fish. Full dream today avoid gas TV.\nWithin recently pretty book his there. Both sign best."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
