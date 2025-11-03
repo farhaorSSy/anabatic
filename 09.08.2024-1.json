@@ -1,0 +1,25 @@
+{
+    "name": "Nicole West",
+    "age": 47,
+    "address": {
+        "street": "Smith Trail",
+        "city": "Lake Cassandra",
+        "state": "Virginia",
+        "zip": "74243"
+    },
+    "contact": {
+        "phone": "727.627.0023x934",
+        "servicePhone": "800148317"
+    },
+    "birthday": "1978-27-08",
+    "ip": "181.21.29.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Research economic director western one. Close hot born yard. Raise quality agency stand kind. Very sell military size their work.\nFire trial structure. He meet memory others police should.",
+        "bio": "Shake somebody apply stay. National factor house agency although.\nWall ground another region. Boy tend as piece.\nUnit it bill sign. Direction street smile make true. Believe worker money huge any."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
