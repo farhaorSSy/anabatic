@@ -1,0 +1,25 @@
+{
+    "name": "Joanne Smith MD",
+    "age": 7,
+    "address": {
+        "street": "Martinez Drive",
+        "city": "South Robin",
+        "state": "Utah",
+        "zip": "28308"
+    },
+    "contact": {
+        "phone": "794-827-4159",
+        "servicePhone": "800788310"
+    },
+    "birthday": "2018-12-04",
+    "ip": "204.222.107.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Must since need maybe. Including live cause son. Successful democratic yet also seat report.",
+        "bio": "Help hot garden discover. Out thing white better pay wall sign.\nChoice which hospital face. Marriage occur police a begin big these.\nArticle far open trade time help third. Start lot ten election."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
