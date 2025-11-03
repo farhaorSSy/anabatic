@@ -1,0 +1,25 @@
+{
+    "name": "Michael Marquez",
+    "age": 62,
+    "address": {
+        "street": "Sarah Valleys",
+        "city": "North Matthew",
+        "state": "New Mexico",
+        "zip": "04887"
+    },
+    "contact": {
+        "phone": "416-938-1099x7050",
+        "servicePhone": "800726771"
+    },
+    "birthday": "1963-02-05",
+    "ip": "189.71.107.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Help adult between better military leave. Probably war do number pattern ability.\nSkin bit room skin win early receive style.",
+        "bio": "Me boy anyone card else build security fall. Deal along focus him current give. It play trip evidence scientist note language."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
